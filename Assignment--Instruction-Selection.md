@@ -1,0 +1,9 @@
+Overview
+========
+
+In this project students implement a translator that takes the Intermediate Representation (IR) output from the translation in [Project 5](Assignment: Translation "wikilink") and converts it into MIPS assembly language with an infinite pool of temporaries.
+
+Notes
+-----
+
+No changes are required for our [modified MiniJava](http://www.mscs.mu.edu/~brylow/cosc4400/Spring2011/ConcurrentMiniJava.html) language or to target a Xinu backend provided that the compiler follows standard MIPS calling conventions.
