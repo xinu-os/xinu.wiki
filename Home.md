@@ -43,4 +43,4 @@ Other Embedded Xinu Information
 
 * * * * *
 
-<small><small><small>The Xinu Lab is brought to you in part by [M&M's](XMMS "wikilink").</small></small></small> \_\_NOTOC\_\_ \_\_NOEDITSECTION\_\_
+<small><small><small>The Xinu Lab is brought to you in part by [M&M's](XMMS "wikilink").</small></small></small>
