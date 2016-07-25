@@ -1,4 +1,5 @@
-﻿## 在Eclipse中开发运行于树莓派的Xinu之具体文档
+﻿[原文地址](https://github.com/hzhou81/xinu-documents/)
+## 在Eclipse中开发运行于树莓派的Xinu之具体文档
 + 安装Git并且下载最新的XINU代码
 <pre><code>sudo apt-get install git
 cd Documents
